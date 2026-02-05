@@ -1,0 +1,24 @@
+{
+    "name": "trimis/trimis-php",
+    "description": "Official Trimis SDK for PHP - Send emails, push notifications, and chat messages",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Trimis.ro",
+            "email": "support@trimis.ro"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Trimis\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
