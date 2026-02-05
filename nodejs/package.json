@@ -1,0 +1,29 @@
+{
+  "name": "trimis-node",
+  "version": "1.0.0",
+  "description": "Official Trimis SDK for Node.js - Send emails, push notifications, and chat messages",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "trimis",
+    "email",
+    "smtp",
+    "push-notifications",
+    "chat",
+    "api"
+  ],
+  "author": "Trimis.ro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trimis-ro/trimis-node.git"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

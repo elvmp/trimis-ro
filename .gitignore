@@ -1,0 +1,16 @@
+# Dependencies
+nodejs/node_modules/
+php/vendor/
+
+# Python build / install
+python/dist/
+python/*.egg-info/
+python/*.egg/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.log
