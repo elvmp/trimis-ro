@@ -10,6 +10,10 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
+# Internal / maintainer-only (not for end users on GitHub)
+PUBLISH.md
+**/PUBLISH-INSTRUCTIONS.md
+
 # IDE / OS
 .idea/
 .DS_Store
